@@ -1,5 +1,21 @@
 # Shadab S — Portfolio
 
-Single-file portfolio site (`index.html`). Open it in a browser or host it on GitHub Pages / Netlify / Vercel.
+Live site: [https://sha-s.in](https://sha-s.in)
 
-Admin: click the header photo 6 times within 6 seconds to open the login (Supabase backend).
+Personal portfolio website of Shadab S — web development, app development, UI/UX, graphic design, photography and videography.
+
+Built as a single `index.html` with a Supabase backend for the private admin dashboard.
+
+## Copyright Notice
+
+Public Repository with Copyright Notice
+
+Copyright © 2026 Shadab S.
+
+All Rights Reserved.
+
+This repository contains my personal portfolio source code.
+Unauthorized reproduction, redistribution, or commercial
+use is prohibited without prior written permission.
+
+For permission requests, contact: sha@sha-s.in
